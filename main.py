@@ -20,6 +20,7 @@ SENTENCES = [
 # the text exactly as written, all 510 characters of it.
 TEXT = " ".join(SENTENCES)
 
+# Guard: any edit to SENTENCES must keep the join at 510 characters.
 assert len(TEXT) == 510
 
 
