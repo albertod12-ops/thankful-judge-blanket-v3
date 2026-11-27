@@ -39,6 +39,7 @@ TEXT = "".join(
 
 
 def write_entry(text: str, path: str = "/output/entry.txt") -> None:
+    """Write the text to path, readable by every user (mode 0644)."""
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
         f.write(text)
